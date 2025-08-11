@@ -38,7 +38,4 @@ If you don't like italics, you can choose the `No italics` variant of the theme.
 [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)  
 [MonaSpace Neon](https://github.com/githubnext/monaspace)
 
-### Credits
 
-[VSCode team](https://github.com/microsoft/vscode)  
-[binaryify](https://github.com/Binaryify/OneDark-Pro)
